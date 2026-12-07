@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="MechanicShop.Application/MechanicShop.Application.csproj" />
+  <Project Path="MechanicShop.Contract/MechanicShop.Contract.csproj" />
+  <Project Path="MechanicShop.Domain/MechanicShop.Domain.csproj" />
+  <Project Path="MechanicShop.Infrastructure/MechanicShop.Infrastructure.csproj" />
+  <Project Path="MechanicShop.UI/MechanicShop.UI.csproj" />
+  <Project Path="MechanicShow.API/MechanicShow.API.csproj" />
+</Solution>

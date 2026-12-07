@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShow.API", "MechanicShow.API.csproj", "{434E3FEB-0922-4327-9974-2C95568D5463}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{B4F824DB-6B20-4F53-AAB1-BF5AAA37D965}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.Contract", "..\MechanicShop.Contract\MechanicShop.Contract.csproj", "{79E9C36C-7BDB-42DD-96D6-CC8F68354F95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.Infrastructure", "..\MechanicShop.Infrastructure\MechanicShop.Infrastructure.csproj", "{87F3DB3B-8850-3202-8A3F-AFBE095C1880}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.Application", "..\MechanicShop.Application\MechanicShop.Application.csproj", "{34E48B24-A383-2C11-29F4-C0B5EEC85089}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.UI", "..\MechanicShop.UI\MechanicShop.UI.csproj", "{CF66621F-0574-15A7-D2C1-B11CF743E5EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{434E3FEB-0922-4327-9974-2C95568D5463}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{434E3FEB-0922-4327-9974-2C95568D5463}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{434E3FEB-0922-4327-9974-2C95568D5463}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{434E3FEB-0922-4327-9974-2C95568D5463}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79E9C36C-7BDB-42DD-96D6-CC8F68354F95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79E9C36C-7BDB-42DD-96D6-CC8F68354F95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79E9C36C-7BDB-42DD-96D6-CC8F68354F95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79E9C36C-7BDB-42DD-96D6-CC8F68354F95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87F3DB3B-8850-3202-8A3F-AFBE095C1880}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87F3DB3B-8850-3202-8A3F-AFBE095C1880}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87F3DB3B-8850-3202-8A3F-AFBE095C1880}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87F3DB3B-8850-3202-8A3F-AFBE095C1880}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34E48B24-A383-2C11-29F4-C0B5EEC85089}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34E48B24-A383-2C11-29F4-C0B5EEC85089}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34E48B24-A383-2C11-29F4-C0B5EEC85089}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34E48B24-A383-2C11-29F4-C0B5EEC85089}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{434E3FEB-0922-4327-9974-2C95568D5463} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{79E9C36C-7BDB-42DD-96D6-CC8F68354F95} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{87F3DB3B-8850-3202-8A3F-AFBE095C1880} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{34E48B24-A383-2C11-29F4-C0B5EEC85089} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CF66621F-0574-15A7-D2C1-B11CF743E5EB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD02E28D-C505-4EB6-92E3-017DE4121034}
+	EndGlobalSection
+EndGlobal
