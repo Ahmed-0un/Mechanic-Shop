@@ -1,5 +1,2 @@
 
-
-
-
-                                            ** Michanic Shop Sys **
+** Mechanic Shop Sys **
