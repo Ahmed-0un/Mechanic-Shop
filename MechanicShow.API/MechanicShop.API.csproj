@@ -15,4 +15,8 @@
     <ProjectReference Include="..\MechanicShop.Contract\MechanicShop.Contract.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
 </Project>

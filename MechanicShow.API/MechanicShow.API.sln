@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37012.4 d17.14
+VisualStudioVersion = 17.14.37012.4
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShow.API", "MechanicShow.API.csproj", "{434E3FEB-0922-4327-9974-2C95568D5463}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.API", "MechanicShop.API.csproj", "{434E3FEB-0922-4327-9974-2C95568D5463}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
@@ -16,6 +16,13 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.Application", "..\MechanicShop.Application\MechanicShop.Application.csproj", "{34E48B24-A383-2C11-29F4-C0B5EEC85089}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.UI", "..\MechanicShop.UI\MechanicShop.UI.csproj", "{CF66621F-0574-15A7-D2C1-B11CF743E5EB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MechanicShop.Domain", "..\MechanicShop.Domain\MechanicShop.Domain.csproj", "{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		readme.md = readme.md
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -43,6 +50,10 @@ Global
 		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CF66621F-0574-15A7-D2C1-B11CF743E5EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -53,6 +64,7 @@ Global
 		{87F3DB3B-8850-3202-8A3F-AFBE095C1880} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{34E48B24-A383-2C11-29F4-C0B5EEC85089} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{CF66621F-0574-15A7-D2C1-B11CF743E5EB} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A6957B6F-D6D5-75F9-223F-0DFDA566ECA2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {AD02E28D-C505-4EB6-92E3-017DE4121034}
