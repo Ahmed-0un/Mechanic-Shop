@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace MechanicShop.Domain.Vehicles
+{
+    public sealed class VehicleErrors
+    {
+        public static Error MakeRequired =>
+       Error.Validation("Vehicle_Make_Required", "Vehicle make is required");
+
+        public static Error ModelRequired =>
+            Error.Validation("Vehicle_Model_Required", "Vehicle model is required");
+
+        public static Error LicensePlateRequired =>
+            Error.Validation("Vehicle_LicensePlate_Make_Required", "Vehicle license plate is required");
+
+        public static Error YearInvalid =>
+            Error.Validation("Vehicle_Year_Invalid", "Year must be between 1886 and next year.");
+
+
+    }
+}
